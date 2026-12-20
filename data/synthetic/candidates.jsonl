@@ -1,0 +1,300 @@
+{"candidate_id": "C0001", "city": "London", "raw_skills": ["SQL"], "resume_text": "London | 0 years experience | Skills: SQL", "years_exp": 0}
+{"candidate_id": "C0002", "city": "Lahore", "raw_skills": ["Machine Learning", "Docker"], "resume_text": "Lahore | 2 years experience | Skills: Machine Learning, Docker", "years_exp": 2}
+{"candidate_id": "C0003", "city": "Karachi", "raw_skills": ["NodeJS"], "resume_text": "Karachi | 0 years experience | Skills: NodeJS", "years_exp": 0}
+{"candidate_id": "C0004", "city": "Lahore", "raw_skills": ["React", "Docker", "NodeJS"], "resume_text": "Lahore | 1 years experience | Skills: React, Docker, NodeJS", "years_exp": 1}
+{"candidate_id": "C0005", "city": "Bangalore", "raw_skills": ["Docker", "PyTorch", "SQL"], "resume_text": "Bangalore | 1 years experience | Skills: Docker, PyTorch, SQL", "years_exp": 1}
+{"candidate_id": "C0006", "city": "Lahore", "raw_skills": ["python ", "Docker"], "resume_text": "Lahore | 6 years experience | Skills: python , Docker", "years_exp": 6}
+{"candidate_id": "C0007", "city": "Karachi", "raw_skills": ["Python", "AWS", "python ", "NodeJS"], "resume_text": "Karachi | 6 years experience | Skills: Python, AWS, python , NodeJS", "years_exp": 6}
+{"candidate_id": "C0008", "city": "Karachi", "raw_skills": ["Machine Learning", "NodeJS", "python ", "Python"], "resume_text": "Karachi | 10 years experience | Skills: Machine Learning, NodeJS, python , Python", "years_exp": 10}
+{"candidate_id": "C0009", "city": "London", "raw_skills": ["NodeJS", "python "], "resume_text": "London | 5 years experience | Skills: NodeJS, python ", "years_exp": 5}
+{"candidate_id": "C0010", "city": "Bangalore", "raw_skills": ["PyTorch", "Machine Learning", "NodeJS"], "resume_text": "Bangalore | 6 years experience | Skills: PyTorch, Machine Learning, NodeJS", "years_exp": 6}
+{"candidate_id": "C0011", "city": "London", "raw_skills": ["React", "NodeJS", "Node.js"], "resume_text": "London | 2 years experience | Skills: React, NodeJS, Node.js", "years_exp": 2}
+{"candidate_id": "C0012", "city": "Bangalore", "raw_skills": ["PyTorch", "Python", "NodeJS"], "resume_text": "Bangalore | 9 years experience | Skills: PyTorch, Python, NodeJS", "years_exp": 9}
+{"candidate_id": "C0013", "city": "Karachi", "raw_skills": ["python ", "NodeJS", "PyTorch", "Machine Learning"], "resume_text": "Karachi | 7 years experience | Skills: python , NodeJS, PyTorch, Machine Learning", "years_exp": 7}
+{"candidate_id": "C0014", "city": "London", "raw_skills": ["SQL", "Node.js", "NodeJS"], "resume_text": "London | 8 years experience | Skills: SQL, Node.js, NodeJS", "years_exp": 8}
+{"candidate_id": "C0015", "city": "London", "raw_skills": ["Machine Learning", "Docker", "PyTorch", "python ", "React"], "resume_text": "London | 5 years experience | Skills: Machine Learning, Docker, PyTorch, python , React", "years_exp": 5}
+{"candidate_id": "C0016", "city": "Dubai", "raw_skills": ["Node.js", "Machine Learning"], "resume_text": "Dubai | 1 years experience | Skills: Node.js, Machine Learning", "years_exp": 1}
+{"candidate_id": "C0017", "city": "London", "raw_skills": ["Docker", "AWS", "SQL", "React", "Python"], "resume_text": "London | 2 years experience | Skills: Docker, AWS, SQL, React, Python", "years_exp": 2}
+{"candidate_id": "C0018", "city": "London", "raw_skills": ["PyTorch", "python ", "SQL", "NodeJS"], "resume_text": "London | 9 years experience | Skills: PyTorch, python , SQL, NodeJS", "years_exp": 9}
+{"candidate_id": "C0019", "city": "Lahore", "raw_skills": ["React", "python ", "SQL"], "resume_text": "Lahore | 5 years experience | Skills: React, python , SQL", "years_exp": 5}
+{"candidate_id": "C0020", "city": "London", "raw_skills": ["PyTorch", "Node.js", "Python"], "resume_text": "London | 4 years experience | Skills: PyTorch, Node.js, Python", "years_exp": 4}
+{"candidate_id": "C0021", "city": "Dubai", "raw_skills": ["PyTorch", "SQL"], "resume_text": "Dubai | 1 years experience | Skills: PyTorch, SQL", "years_exp": 1}
+{"candidate_id": "C0022", "city": "Lahore", "raw_skills": ["Machine Learning"], "resume_text": "Lahore | 0 years experience | Skills: Machine Learning", "years_exp": 0}
+{"candidate_id": "C0023", "city": "Karachi", "raw_skills": ["AWS"], "resume_text": "Karachi | 0 years experience | Skills: AWS", "years_exp": 0}
+{"candidate_id": "C0024", "city": "Karachi", "raw_skills": ["Node.js", "AWS", "Machine Learning"], "resume_text": "Karachi | 9 years experience | Skills: Node.js, AWS, Machine Learning", "years_exp": 9}
+{"candidate_id": "C0025", "city": "Islamabad", "raw_skills": ["NodeJS", "React", "Machine Learning", "PyTorch", "Node.js"], "resume_text": "Islamabad | 10 years experience | Skills: NodeJS, React, Machine Learning, PyTorch, Node.js", "years_exp": 10}
+{"candidate_id": "C0026", "city": "Bangalore", "raw_skills": ["React", "AWS", "python ", "Machine Learning", "Docker"], "resume_text": "Bangalore | 6 years experience | Skills: React, AWS, python , Machine Learning, Docker", "years_exp": 6}
+{"candidate_id": "C0027", "city": "Karachi", "raw_skills": ["Machine Learning", "NodeJS", "Python"], "resume_text": "Karachi | 10 years experience | Skills: Machine Learning, NodeJS, Python", "years_exp": 10}
+{"candidate_id": "C0028", "city": "Karachi", "raw_skills": ["python ", "Python", "PyTorch"], "resume_text": "Karachi | 1 years experience | Skills: python , Python, PyTorch", "years_exp": 1}
+{"candidate_id": "C0029", "city": "Karachi", "raw_skills": ["NodeJS", "React", "Node.js", "PyTorch", "SQL"], "resume_text": "Karachi | 5 years experience | Skills: NodeJS, React, Node.js, PyTorch, SQL", "years_exp": 5}
+{"candidate_id": "C0030", "city": "Dubai", "raw_skills": ["NodeJS", "python ", "React", "PyTorch", "Machine Learning"], "resume_text": "Dubai | 8 years experience | Skills: NodeJS, python , React, PyTorch, Machine Learning", "years_exp": 8}
+{"candidate_id": "C0031", "city": "Islamabad", "raw_skills": ["python ", "Python"], "resume_text": "Islamabad | 8 years experience | Skills: python , Python", "years_exp": 8}
+{"candidate_id": "C0032", "city": "Bangalore", "raw_skills": ["NodeJS", "Machine Learning", "AWS"], "resume_text": "Bangalore | 2 years experience | Skills: NodeJS, Machine Learning, AWS", "years_exp": 2}
+{"candidate_id": "C0033", "city": "Lahore", "raw_skills": ["NodeJS", "python ", "AWS", "Docker", "SQL"], "resume_text": "Lahore | 5 years experience | Skills: NodeJS, python , AWS, Docker, SQL", "years_exp": 5}
+{"candidate_id": "C0034", "city": "Karachi", "raw_skills": ["React"], "resume_text": "Karachi | 0 years experience | Skills: React", "years_exp": 0}
+{"candidate_id": "C0035", "city": "Karachi", "raw_skills": ["Docker", "AWS", "React"], "resume_text": "Karachi | 4 years experience | Skills: Docker, AWS, React", "years_exp": 4}
+{"candidate_id": "C0036", "city": "Lahore", "raw_skills": ["Docker", "Python", "Machine Learning"], "resume_text": "Lahore | 1 years experience | Skills: Docker, Python, Machine Learning", "years_exp": 1}
+{"candidate_id": "C0037", "city": "Islamabad", "raw_skills": ["Docker", "React", "AWS", "python "], "resume_text": "Islamabad | 8 years experience | Skills: Docker, React, AWS, python ", "years_exp": 8}
+{"candidate_id": "C0038", "city": "Lahore", "raw_skills": ["PyTorch", "Python"], "resume_text": "Lahore | 1 years experience | Skills: PyTorch, Python", "years_exp": 1}
+{"candidate_id": "C0039", "city": "Karachi", "raw_skills": ["Python", "React", "python "], "resume_text": "Karachi | 9 years experience | Skills: Python, React, python ", "years_exp": 9}
+{"candidate_id": "C0040", "city": "Lahore", "raw_skills": ["python "], "resume_text": "Lahore | 0 years experience | Skills: python ", "years_exp": 0}
+{"candidate_id": "C0041", "city": "London", "raw_skills": ["Machine Learning", "NodeJS"], "resume_text": "London | 7 years experience | Skills: Machine Learning, NodeJS", "years_exp": 7}
+{"candidate_id": "C0042", "city": "Dubai", "raw_skills": ["Docker", "React"], "resume_text": "Dubai | 10 years experience | Skills: Docker, React", "years_exp": 10}
+{"candidate_id": "C0043", "city": "Islamabad", "raw_skills": ["NodeJS", "SQL", "Docker", "python "], "resume_text": "Islamabad | 4 years experience | Skills: NodeJS, SQL, Docker, python ", "years_exp": 4}
+{"candidate_id": "C0044", "city": "London", "raw_skills": ["python ", "Python", "AWS", "SQL"], "resume_text": "London | 8 years experience | Skills: python , Python, AWS, SQL", "years_exp": 8}
+{"candidate_id": "C0045", "city": "Dubai", "raw_skills": ["React", "SQL", "Node.js"], "resume_text": "Dubai | 2 years experience | Skills: React, SQL, Node.js", "years_exp": 2}
+{"candidate_id": "C0046", "city": "Islamabad", "raw_skills": ["SQL", "Node.js", "AWS", "Docker"], "resume_text": "Islamabad | 4 years experience | Skills: SQL, Node.js, AWS, Docker", "years_exp": 4}
+{"candidate_id": "C0047", "city": "Dubai", "raw_skills": ["React", "SQL"], "resume_text": "Dubai | 10 years experience | Skills: React, SQL", "years_exp": 10}
+{"candidate_id": "C0048", "city": "London", "raw_skills": ["Node.js"], "resume_text": "London | 0 years experience | Skills: Node.js", "years_exp": 0}
+{"candidate_id": "C0049", "city": "Islamabad", "raw_skills": ["python "], "resume_text": "Islamabad | 0 years experience | Skills: python ", "years_exp": 0}
+{"candidate_id": "C0050", "city": "London", "raw_skills": ["Machine Learning", "NodeJS", "PyTorch", "python "], "resume_text": "London | 5 years experience | Skills: Machine Learning, NodeJS, PyTorch, python ", "years_exp": 5}
+{"candidate_id": "C0051", "city": "London", "raw_skills": ["SQL", "Python", "python ", "PyTorch", "NodeJS"], "resume_text": "London | 5 years experience | Skills: SQL, Python, python , PyTorch, NodeJS", "years_exp": 5}
+{"candidate_id": "C0052", "city": "Islamabad", "raw_skills": ["PyTorch"], "resume_text": "Islamabad | 0 years experience | Skills: PyTorch", "years_exp": 0}
+{"candidate_id": "C0053", "city": "Lahore", "raw_skills": ["AWS", "React", "Docker"], "resume_text": "Lahore | 5 years experience | Skills: AWS, React, Docker", "years_exp": 5}
+{"candidate_id": "C0054", "city": "Dubai", "raw_skills": ["python "], "resume_text": "Dubai | 0 years experience | Skills: python ", "years_exp": 0}
+{"candidate_id": "C0055", "city": "London", "raw_skills": ["PyTorch", "React"], "resume_text": "London | 9 years experience | Skills: PyTorch, React", "years_exp": 9}
+{"candidate_id": "C0056", "city": "Lahore", "raw_skills": ["PyTorch", "Python", "Machine Learning", "python "], "resume_text": "Lahore | 1 years experience | Skills: PyTorch, Python, Machine Learning, python ", "years_exp": 1}
+{"candidate_id": "C0057", "city": "London", "raw_skills": ["React", "Docker", "Node.js", "python "], "resume_text": "London | 2 years experience | Skills: React, Docker, Node.js, python ", "years_exp": 2}
+{"candidate_id": "C0058", "city": "Lahore", "raw_skills": ["Python", "Node.js", "PyTorch", "Docker", "NodeJS"], "resume_text": "Lahore | 3 years experience | Skills: Python, Node.js, PyTorch, Docker, NodeJS", "years_exp": 3}
+{"candidate_id": "C0059", "city": "London", "raw_skills": ["Node.js", "python ", "Docker", "AWS"], "resume_text": "London | 4 years experience | Skills: Node.js, python , Docker, AWS", "years_exp": 4}
+{"candidate_id": "C0060", "city": "Karachi", "raw_skills": ["AWS", "PyTorch", "SQL"], "resume_text": "Karachi | 4 years experience | Skills: AWS, PyTorch, SQL", "years_exp": 4}
+{"candidate_id": "C0061", "city": "Lahore", "raw_skills": ["PyTorch", "SQL", "python ", "Docker", "Node.js"], "resume_text": "Lahore | 4 years experience | Skills: PyTorch, SQL, python , Docker, Node.js", "years_exp": 4}
+{"candidate_id": "C0062", "city": "Islamabad", "raw_skills": ["Python", "python ", "SQL", "React"], "resume_text": "Islamabad | 7 years experience | Skills: Python, python , SQL, React", "years_exp": 7}
+{"candidate_id": "C0063", "city": "Dubai", "raw_skills": ["python ", "Docker"], "resume_text": "Dubai | 5 years experience | Skills: python , Docker", "years_exp": 5}
+{"candidate_id": "C0064", "city": "Islamabad", "raw_skills": ["Machine Learning", "React", "python ", "NodeJS", "SQL"], "resume_text": "Islamabad | 6 years experience | Skills: Machine Learning, React, python , NodeJS, SQL", "years_exp": 6}
+{"candidate_id": "C0065", "city": "Lahore", "raw_skills": ["React", "Machine Learning"], "resume_text": "Lahore | 7 years experience | Skills: React, Machine Learning", "years_exp": 7}
+{"candidate_id": "C0066", "city": "London", "raw_skills": ["Docker", "python ", "PyTorch", "SQL"], "resume_text": "London | 4 years experience | Skills: Docker, python , PyTorch, SQL", "years_exp": 4}
+{"candidate_id": "C0067", "city": "Islamabad", "raw_skills": ["React", "SQL", "Docker", "Node.js"], "resume_text": "Islamabad | 2 years experience | Skills: React, SQL, Docker, Node.js", "years_exp": 2}
+{"candidate_id": "C0068", "city": "Bangalore", "raw_skills": ["NodeJS", "Docker", "React"], "resume_text": "Bangalore | 9 years experience | Skills: NodeJS, Docker, React", "years_exp": 9}
+{"candidate_id": "C0069", "city": "London", "raw_skills": ["Docker", "React", "Python", "Node.js"], "resume_text": "London | 3 years experience | Skills: Docker, React, Python, Node.js", "years_exp": 3}
+{"candidate_id": "C0070", "city": "Islamabad", "raw_skills": ["AWS", "Machine Learning", "React", "PyTorch"], "resume_text": "Islamabad | 10 years experience | Skills: AWS, Machine Learning, React, PyTorch", "years_exp": 10}
+{"candidate_id": "C0071", "city": "Lahore", "raw_skills": ["SQL", "React"], "resume_text": "Lahore | 3 years experience | Skills: SQL, React", "years_exp": 3}
+{"candidate_id": "C0072", "city": "London", "raw_skills": ["NodeJS", "SQL"], "resume_text": "London | 6 years experience | Skills: NodeJS, SQL", "years_exp": 6}
+{"candidate_id": "C0073", "city": "Lahore", "raw_skills": ["Python", "NodeJS"], "resume_text": "Lahore | 3 years experience | Skills: Python, NodeJS", "years_exp": 3}
+{"candidate_id": "C0074", "city": "Bangalore", "raw_skills": ["Docker", "NodeJS", "Machine Learning", "React", "AWS"], "resume_text": "Bangalore | 2 years experience | Skills: Docker, NodeJS, Machine Learning, React, AWS", "years_exp": 2}
+{"candidate_id": "C0075", "city": "Lahore", "raw_skills": ["Python"], "resume_text": "Lahore | 0 years experience | Skills: Python", "years_exp": 0}
+{"candidate_id": "C0076", "city": "Karachi", "raw_skills": ["React", "AWS", "Python"], "resume_text": "Karachi | 4 years experience | Skills: React, AWS, Python", "years_exp": 4}
+{"candidate_id": "C0077", "city": "Dubai", "raw_skills": ["Node.js", "AWS", "PyTorch", "Docker", "NodeJS"], "resume_text": "Dubai | 2 years experience | Skills: Node.js, AWS, PyTorch, Docker, NodeJS", "years_exp": 2}
+{"candidate_id": "C0078", "city": "Dubai", "raw_skills": ["React", "AWS", "Node.js", "PyTorch", "NodeJS"], "resume_text": "Dubai | 9 years experience | Skills: React, AWS, Node.js, PyTorch, NodeJS", "years_exp": 9}
+{"candidate_id": "C0079", "city": "Bangalore", "raw_skills": ["React", "AWS", "NodeJS", "Node.js"], "resume_text": "Bangalore | 4 years experience | Skills: React, AWS, NodeJS, Node.js", "years_exp": 4}
+{"candidate_id": "C0080", "city": "Bangalore", "raw_skills": ["SQL"], "resume_text": "Bangalore | 0 years experience | Skills: SQL", "years_exp": 0}
+{"candidate_id": "C0081", "city": "Lahore", "raw_skills": ["Node.js", "Machine Learning"], "resume_text": "Lahore | 6 years experience | Skills: Node.js, Machine Learning", "years_exp": 6}
+{"candidate_id": "C0082", "city": "Lahore", "raw_skills": ["python ", "Docker", "React"], "resume_text": "Lahore | 3 years experience | Skills: python , Docker, React", "years_exp": 3}
+{"candidate_id": "C0083", "city": "Islamabad", "raw_skills": ["NodeJS", "Docker"], "resume_text": "Islamabad | 7 years experience | Skills: NodeJS, Docker", "years_exp": 7}
+{"candidate_id": "C0084", "city": "Bangalore", "raw_skills": ["Machine Learning", "Docker"], "resume_text": "Bangalore | 10 years experience | Skills: Machine Learning, Docker", "years_exp": 10}
+{"candidate_id": "C0085", "city": "Bangalore", "raw_skills": ["PyTorch"], "resume_text": "Bangalore | 0 years experience | Skills: PyTorch", "years_exp": 0}
+{"candidate_id": "C0086", "city": "Islamabad", "raw_skills": ["AWS", "NodeJS", "SQL"], "resume_text": "Islamabad | 7 years experience | Skills: AWS, NodeJS, SQL", "years_exp": 7}
+{"candidate_id": "C0087", "city": "Bangalore", "raw_skills": ["Docker", "Node.js", "AWS", "python "], "resume_text": "Bangalore | 7 years experience | Skills: Docker, Node.js, AWS, python ", "years_exp": 7}
+{"candidate_id": "C0088", "city": "Dubai", "raw_skills": ["python ", "Docker"], "resume_text": "Dubai | 7 years experience | Skills: python , Docker", "years_exp": 7}
+{"candidate_id": "C0089", "city": "Lahore", "raw_skills": ["SQL", "Docker"], "resume_text": "Lahore | 3 years experience | Skills: SQL, Docker", "years_exp": 3}
+{"candidate_id": "C0090", "city": "Islamabad", "raw_skills": ["Docker", "SQL", "Machine Learning", "Node.js"], "resume_text": "Islamabad | 6 years experience | Skills: Docker, SQL, Machine Learning, Node.js", "years_exp": 6}
+{"candidate_id": "C0091", "city": "Karachi", "raw_skills": ["PyTorch", "NodeJS"], "resume_text": "Karachi | 9 years experience | Skills: PyTorch, NodeJS", "years_exp": 9}
+{"candidate_id": "C0092", "city": "London", "raw_skills": ["Python"], "resume_text": "London | 0 years experience | Skills: Python", "years_exp": 0}
+{"candidate_id": "C0093", "city": "Karachi", "raw_skills": ["Machine Learning", "Node.js"], "resume_text": "Karachi | 4 years experience | Skills: Machine Learning, Node.js", "years_exp": 4}
+{"candidate_id": "C0094", "city": "Lahore", "raw_skills": ["python "], "resume_text": "Lahore | 0 years experience | Skills: python ", "years_exp": 0}
+{"candidate_id": "C0095", "city": "Dubai", "raw_skills": ["PyTorch", "Node.js", "python ", "Docker"], "resume_text": "Dubai | 8 years experience | Skills: PyTorch, Node.js, python , Docker", "years_exp": 8}
+{"candidate_id": "C0096", "city": "Lahore", "raw_skills": ["SQL", "Docker"], "resume_text": "Lahore | 2 years experience | Skills: SQL, Docker", "years_exp": 2}
+{"candidate_id": "C0097", "city": "Bangalore", "raw_skills": ["Machine Learning", "NodeJS"], "resume_text": "Bangalore | 4 years experience | Skills: Machine Learning, NodeJS", "years_exp": 4}
+{"candidate_id": "C0098", "city": "Karachi", "raw_skills": ["Machine Learning", "Python"], "resume_text": "Karachi | 5 years experience | Skills: Machine Learning, Python", "years_exp": 5}
+{"candidate_id": "C0099", "city": "Islamabad", "raw_skills": ["React", "PyTorch"], "resume_text": "Islamabad | 6 years experience | Skills: React, PyTorch", "years_exp": 6}
+{"candidate_id": "C0100", "city": "Karachi", "raw_skills": ["Docker", "PyTorch"], "resume_text": "Karachi | 8 years experience | Skills: Docker, PyTorch", "years_exp": 8}
+{"candidate_id": "C0101", "city": "London", "raw_skills": ["Docker", "Node.js", "SQL"], "resume_text": "London | 8 years experience | Skills: Docker, Node.js, SQL", "years_exp": 8}
+{"candidate_id": "C0102", "city": "Dubai", "raw_skills": ["AWS", "Docker", "SQL", "Node.js", "python "], "resume_text": "Dubai | 9 years experience | Skills: AWS, Docker, SQL, Node.js, python ", "years_exp": 9}
+{"candidate_id": "C0103", "city": "Karachi", "raw_skills": ["AWS", "Docker", "PyTorch"], "resume_text": "Karachi | 8 years experience | Skills: AWS, Docker, PyTorch", "years_exp": 8}
+{"candidate_id": "C0104", "city": "Karachi", "raw_skills": ["AWS", "NodeJS", "PyTorch"], "resume_text": "Karachi | 6 years experience | Skills: AWS, NodeJS, PyTorch", "years_exp": 6}
+{"candidate_id": "C0105", "city": "Islamabad", "raw_skills": ["React", "Python", "NodeJS", "Machine Learning"], "resume_text": "Islamabad | 10 years experience | Skills: React, Python, NodeJS, Machine Learning", "years_exp": 10}
+{"candidate_id": "C0106", "city": "Lahore", "raw_skills": ["AWS", "Machine Learning", "React"], "resume_text": "Lahore | 8 years experience | Skills: AWS, Machine Learning, React", "years_exp": 8}
+{"candidate_id": "C0107", "city": "Karachi", "raw_skills": ["NodeJS"], "resume_text": "Karachi | 0 years experience | Skills: NodeJS", "years_exp": 0}
+{"candidate_id": "C0108", "city": "Bangalore", "raw_skills": ["AWS", "React", "PyTorch", "NodeJS"], "resume_text": "Bangalore | 5 years experience | Skills: AWS, React, PyTorch, NodeJS", "years_exp": 5}
+{"candidate_id": "C0109", "city": "London", "raw_skills": ["SQL", "Machine Learning", "React", "python ", "Python"], "resume_text": "London | 6 years experience | Skills: SQL, Machine Learning, React, python , Python", "years_exp": 6}
+{"candidate_id": "C0110", "city": "London", "raw_skills": ["NodeJS", "Machine Learning", "AWS"], "resume_text": "London | 2 years experience | Skills: NodeJS, Machine Learning, AWS", "years_exp": 2}
+{"candidate_id": "C0111", "city": "Islamabad", "raw_skills": ["python ", "NodeJS", "SQL", "Machine Learning"], "resume_text": "Islamabad | 9 years experience | Skills: python , NodeJS, SQL, Machine Learning", "years_exp": 9}
+{"candidate_id": "C0112", "city": "Islamabad", "raw_skills": ["SQL", "Python", "React"], "resume_text": "Islamabad | 1 years experience | Skills: SQL, Python, React", "years_exp": 1}
+{"candidate_id": "C0113", "city": "Dubai", "raw_skills": ["python ", "Python", "SQL", "NodeJS", "Docker"], "resume_text": "Dubai | 3 years experience | Skills: python , Python, SQL, NodeJS, Docker", "years_exp": 3}
+{"candidate_id": "C0114", "city": "Bangalore", "raw_skills": ["AWS", "python ", "React", "NodeJS"], "resume_text": "Bangalore | 1 years experience | Skills: AWS, python , React, NodeJS", "years_exp": 1}
+{"candidate_id": "C0115", "city": "Bangalore", "raw_skills": ["Python"], "resume_text": "Bangalore | 0 years experience | Skills: Python", "years_exp": 0}
+{"candidate_id": "C0116", "city": "Lahore", "raw_skills": ["Machine Learning"], "resume_text": "Lahore | 0 years experience | Skills: Machine Learning", "years_exp": 0}
+{"candidate_id": "C0117", "city": "Islamabad", "raw_skills": ["NodeJS"], "resume_text": "Islamabad | 0 years experience | Skills: NodeJS", "years_exp": 0}
+{"candidate_id": "C0118", "city": "Karachi", "raw_skills": ["React", "Docker", "AWS"], "resume_text": "Karachi | 7 years experience | Skills: React, Docker, AWS", "years_exp": 7}
+{"candidate_id": "C0119", "city": "Bangalore", "raw_skills": ["SQL", "Python", "python ", "Docker", "AWS"], "resume_text": "Bangalore | 10 years experience | Skills: SQL, Python, python , Docker, AWS", "years_exp": 10}
+{"candidate_id": "C0120", "city": "London", "raw_skills": ["NodeJS", "Node.js", "python "], "resume_text": "London | 2 years experience | Skills: NodeJS, Node.js, python ", "years_exp": 2}
+{"candidate_id": "C0121", "city": "Lahore", "raw_skills": ["AWS"], "resume_text": "Lahore | 0 years experience | Skills: AWS", "years_exp": 0}
+{"candidate_id": "C0122", "city": "London", "raw_skills": ["NodeJS", "SQL"], "resume_text": "London | 5 years experience | Skills: NodeJS, SQL", "years_exp": 5}
+{"candidate_id": "C0123", "city": "London", "raw_skills": ["NodeJS", "SQL"], "resume_text": "London | 8 years experience | Skills: NodeJS, SQL", "years_exp": 8}
+{"candidate_id": "C0124", "city": "London", "raw_skills": ["python ", "React", "NodeJS", "PyTorch", "Machine Learning"], "resume_text": "London | 4 years experience | Skills: python , React, NodeJS, PyTorch, Machine Learning", "years_exp": 4}
+{"candidate_id": "C0125", "city": "Islamabad", "raw_skills": ["Node.js", "SQL"], "resume_text": "Islamabad | 2 years experience | Skills: Node.js, SQL", "years_exp": 2}
+{"candidate_id": "C0126", "city": "Dubai", "raw_skills": ["AWS", "python ", "Machine Learning", "PyTorch"], "resume_text": "Dubai | 10 years experience | Skills: AWS, python , Machine Learning, PyTorch", "years_exp": 10}
+{"candidate_id": "C0127", "city": "Islamabad", "raw_skills": ["AWS", "python ", "Python", "NodeJS", "PyTorch"], "resume_text": "Islamabad | 5 years experience | Skills: AWS, python , Python, NodeJS, PyTorch", "years_exp": 5}
+{"candidate_id": "C0128", "city": "Islamabad", "raw_skills": ["NodeJS", "Python"], "resume_text": "Islamabad | 1 years experience | Skills: NodeJS, Python", "years_exp": 1}
+{"candidate_id": "C0129", "city": "London", "raw_skills": ["Node.js", "AWS"], "resume_text": "London | 10 years experience | Skills: Node.js, AWS", "years_exp": 10}
+{"candidate_id": "C0130", "city": "Dubai", "raw_skills": ["Machine Learning", "Docker", "AWS"], "resume_text": "Dubai | 5 years experience | Skills: Machine Learning, Docker, AWS", "years_exp": 5}
+{"candidate_id": "C0131", "city": "Karachi", "raw_skills": ["PyTorch", "python ", "Node.js", "AWS"], "resume_text": "Karachi | 7 years experience | Skills: PyTorch, python , Node.js, AWS", "years_exp": 7}
+{"candidate_id": "C0132", "city": "Bangalore", "raw_skills": ["React", "Python", "AWS", "Machine Learning", "Node.js"], "resume_text": "Bangalore | 5 years experience | Skills: React, Python, AWS, Machine Learning, Node.js", "years_exp": 5}
+{"candidate_id": "C0133", "city": "Islamabad", "raw_skills": ["React", "AWS"], "resume_text": "Islamabad | 7 years experience | Skills: React, AWS", "years_exp": 7}
+{"candidate_id": "C0134", "city": "Bangalore", "raw_skills": ["React"], "resume_text": "Bangalore | 0 years experience | Skills: React", "years_exp": 0}
+{"candidate_id": "C0135", "city": "Islamabad", "raw_skills": ["Python", "NodeJS", "SQL", "AWS", "python "], "resume_text": "Islamabad | 8 years experience | Skills: Python, NodeJS, SQL, AWS, python ", "years_exp": 8}
+{"candidate_id": "C0136", "city": "Islamabad", "raw_skills": ["Python", "NodeJS"], "resume_text": "Islamabad | 8 years experience | Skills: Python, NodeJS", "years_exp": 8}
+{"candidate_id": "C0137", "city": "London", "raw_skills": ["React", "Docker"], "resume_text": "London | 9 years experience | Skills: React, Docker", "years_exp": 9}
+{"candidate_id": "C0138", "city": "Karachi", "raw_skills": ["python ", "Node.js", "AWS", "PyTorch", "React"], "resume_text": "Karachi | 2 years experience | Skills: python , Node.js, AWS, PyTorch, React", "years_exp": 2}
+{"candidate_id": "C0139", "city": "Dubai", "raw_skills": ["AWS", "NodeJS", "Machine Learning", "SQL", "python "], "resume_text": "Dubai | 7 years experience | Skills: AWS, NodeJS, Machine Learning, SQL, python ", "years_exp": 7}
+{"candidate_id": "C0140", "city": "Bangalore", "raw_skills": ["python ", "SQL", "Docker"], "resume_text": "Bangalore | 10 years experience | Skills: python , SQL, Docker", "years_exp": 10}
+{"candidate_id": "C0141", "city": "Islamabad", "raw_skills": ["Python", "SQL", "React", "Docker"], "resume_text": "Islamabad | 9 years experience | Skills: Python, SQL, React, Docker", "years_exp": 9}
+{"candidate_id": "C0142", "city": "Dubai", "raw_skills": ["AWS", "React", "Machine Learning"], "resume_text": "Dubai | 8 years experience | Skills: AWS, React, Machine Learning", "years_exp": 8}
+{"candidate_id": "C0143", "city": "Islamabad", "raw_skills": ["AWS", "PyTorch", "NodeJS", "React", "python "], "resume_text": "Islamabad | 9 years experience | Skills: AWS, PyTorch, NodeJS, React, python ", "years_exp": 9}
+{"candidate_id": "C0144", "city": "Dubai", "raw_skills": ["PyTorch", "AWS"], "resume_text": "Dubai | 7 years experience | Skills: PyTorch, AWS", "years_exp": 7}
+{"candidate_id": "C0145", "city": "London", "raw_skills": ["Node.js", "AWS", "Python", "python ", "SQL"], "resume_text": "London | 7 years experience | Skills: Node.js, AWS, Python, python , SQL", "years_exp": 7}
+{"candidate_id": "C0146", "city": "Dubai", "raw_skills": ["python ", "React", "AWS", "Python", "PyTorch"], "resume_text": "Dubai | 2 years experience | Skills: python , React, AWS, Python, PyTorch", "years_exp": 2}
+{"candidate_id": "C0147", "city": "Lahore", "raw_skills": ["AWS", "SQL"], "resume_text": "Lahore | 3 years experience | Skills: AWS, SQL", "years_exp": 3}
+{"candidate_id": "C0148", "city": "Islamabad", "raw_skills": ["PyTorch", "React"], "resume_text": "Islamabad | 7 years experience | Skills: PyTorch, React", "years_exp": 7}
+{"candidate_id": "C0149", "city": "Bangalore", "raw_skills": ["Machine Learning", "python "], "resume_text": "Bangalore | 8 years experience | Skills: Machine Learning, python ", "years_exp": 8}
+{"candidate_id": "C0150", "city": "Lahore", "raw_skills": ["python ", "Docker", "Machine Learning"], "resume_text": "Lahore | 5 years experience | Skills: python , Docker, Machine Learning", "years_exp": 5}
+{"candidate_id": "C0151", "city": "London", "raw_skills": ["Node.js", "SQL", "Python", "AWS", "Machine Learning"], "resume_text": "London | 2 years experience | Skills: Node.js, SQL, Python, AWS, Machine Learning", "years_exp": 2}
+{"candidate_id": "C0152", "city": "Karachi", "raw_skills": ["Node.js", "NodeJS", "Docker", "SQL", "PyTorch"], "resume_text": "Karachi | 6 years experience | Skills: Node.js, NodeJS, Docker, SQL, PyTorch", "years_exp": 6}
+{"candidate_id": "C0153", "city": "Lahore", "raw_skills": ["Machine Learning", "NodeJS", "AWS", "SQL", "python "], "resume_text": "Lahore | 2 years experience | Skills: Machine Learning, NodeJS, AWS, SQL, python ", "years_exp": 2}
+{"candidate_id": "C0154", "city": "Lahore", "raw_skills": ["SQL", "Python", "AWS", "Node.js", "PyTorch"], "resume_text": "Lahore | 5 years experience | Skills: SQL, Python, AWS, Node.js, PyTorch", "years_exp": 5}
+{"candidate_id": "C0155", "city": "Dubai", "raw_skills": ["Machine Learning", "SQL", "Docker", "PyTorch"], "resume_text": "Dubai | 8 years experience | Skills: Machine Learning, SQL, Docker, PyTorch", "years_exp": 8}
+{"candidate_id": "C0156", "city": "Islamabad", "raw_skills": ["Docker", "AWS", "python "], "resume_text": "Islamabad | 5 years experience | Skills: Docker, AWS, python ", "years_exp": 5}
+{"candidate_id": "C0157", "city": "Lahore", "raw_skills": ["SQL", "Python", "Docker", "Node.js"], "resume_text": "Lahore | 6 years experience | Skills: SQL, Python, Docker, Node.js", "years_exp": 6}
+{"candidate_id": "C0158", "city": "Karachi", "raw_skills": ["SQL", "NodeJS", "PyTorch", "python ", "AWS"], "resume_text": "Karachi | 1 years experience | Skills: SQL, NodeJS, PyTorch, python , AWS", "years_exp": 1}
+{"candidate_id": "C0159", "city": "Lahore", "raw_skills": ["Python", "SQL"], "resume_text": "Lahore | 3 years experience | Skills: Python, SQL", "years_exp": 3}
+{"candidate_id": "C0160", "city": "Bangalore", "raw_skills": ["PyTorch"], "resume_text": "Bangalore | 0 years experience | Skills: PyTorch", "years_exp": 0}
+{"candidate_id": "C0161", "city": "London", "raw_skills": ["SQL"], "resume_text": "London | 0 years experience | Skills: SQL", "years_exp": 0}
+{"candidate_id": "C0162", "city": "Islamabad", "raw_skills": ["Node.js", "React", "PyTorch"], "resume_text": "Islamabad | 3 years experience | Skills: Node.js, React, PyTorch", "years_exp": 3}
+{"candidate_id": "C0163", "city": "Dubai", "raw_skills": ["SQL", "AWS", "Machine Learning"], "resume_text": "Dubai | 5 years experience | Skills: SQL, AWS, Machine Learning", "years_exp": 5}
+{"candidate_id": "C0164", "city": "London", "raw_skills": ["python ", "Node.js", "NodeJS", "Docker", "PyTorch"], "resume_text": "London | 2 years experience | Skills: python , Node.js, NodeJS, Docker, PyTorch", "years_exp": 2}
+{"candidate_id": "C0165", "city": "London", "raw_skills": ["python ", "Docker", "Python", "Node.js"], "resume_text": "London | 7 years experience | Skills: python , Docker, Python, Node.js", "years_exp": 7}
+{"candidate_id": "C0166", "city": "Dubai", "raw_skills": ["PyTorch"], "resume_text": "Dubai | 0 years experience | Skills: PyTorch", "years_exp": 0}
+{"candidate_id": "C0167", "city": "London", "raw_skills": ["PyTorch", "python ", "NodeJS", "AWS", "Python"], "resume_text": "London | 5 years experience | Skills: PyTorch, python , NodeJS, AWS, Python", "years_exp": 5}
+{"candidate_id": "C0168", "city": "Dubai", "raw_skills": ["Machine Learning", "NodeJS", "python ", "PyTorch"], "resume_text": "Dubai | 9 years experience | Skills: Machine Learning, NodeJS, python , PyTorch", "years_exp": 9}
+{"candidate_id": "C0169", "city": "Bangalore", "raw_skills": ["python ", "Node.js", "Python", "AWS", "React"], "resume_text": "Bangalore | 5 years experience | Skills: python , Node.js, Python, AWS, React", "years_exp": 5}
+{"candidate_id": "C0170", "city": "Bangalore", "raw_skills": ["NodeJS"], "resume_text": "Bangalore | 0 years experience | Skills: NodeJS", "years_exp": 0}
+{"candidate_id": "C0171", "city": "Dubai", "raw_skills": ["AWS"], "resume_text": "Dubai | 0 years experience | Skills: AWS", "years_exp": 0}
+{"candidate_id": "C0172", "city": "Islamabad", "raw_skills": ["Machine Learning", "Node.js", "Docker", "PyTorch", "Python"], "resume_text": "Islamabad | 9 years experience | Skills: Machine Learning, Node.js, Docker, PyTorch, Python", "years_exp": 9}
+{"candidate_id": "C0173", "city": "Bangalore", "raw_skills": ["PyTorch", "NodeJS"], "resume_text": "Bangalore | 5 years experience | Skills: PyTorch, NodeJS", "years_exp": 5}
+{"candidate_id": "C0174", "city": "Bangalore", "raw_skills": ["python ", "PyTorch", "React", "Python"], "resume_text": "Bangalore | 4 years experience | Skills: python , PyTorch, React, Python", "years_exp": 4}
+{"candidate_id": "C0175", "city": "Bangalore", "raw_skills": ["python ", "NodeJS", "Python", "AWS", "Node.js"], "resume_text": "Bangalore | 2 years experience | Skills: python , NodeJS, Python, AWS, Node.js", "years_exp": 2}
+{"candidate_id": "C0176", "city": "Lahore", "raw_skills": ["python ", "React", "NodeJS"], "resume_text": "Lahore | 10 years experience | Skills: python , React, NodeJS", "years_exp": 10}
+{"candidate_id": "C0177", "city": "Dubai", "raw_skills": ["Node.js", "Python", "SQL", "Docker"], "resume_text": "Dubai | 4 years experience | Skills: Node.js, Python, SQL, Docker", "years_exp": 4}
+{"candidate_id": "C0178", "city": "Lahore", "raw_skills": ["Node.js", "python ", "Python", "React"], "resume_text": "Lahore | 9 years experience | Skills: Node.js, python , Python, React", "years_exp": 9}
+{"candidate_id": "C0179", "city": "Karachi", "raw_skills": ["Python", "Node.js", "SQL", "Machine Learning"], "resume_text": "Karachi | 4 years experience | Skills: Python, Node.js, SQL, Machine Learning", "years_exp": 4}
+{"candidate_id": "C0180", "city": "Lahore", "raw_skills": ["python ", "AWS"], "resume_text": "Lahore | 9 years experience | Skills: python , AWS", "years_exp": 9}
+{"candidate_id": "C0181", "city": "Bangalore", "raw_skills": ["AWS", "React"], "resume_text": "Bangalore | 9 years experience | Skills: AWS, React", "years_exp": 9}
+{"candidate_id": "C0182", "city": "Lahore", "raw_skills": ["AWS", "Python", "React", "NodeJS"], "resume_text": "Lahore | 1 years experience | Skills: AWS, Python, React, NodeJS", "years_exp": 1}
+{"candidate_id": "C0183", "city": "Bangalore", "raw_skills": ["AWS", "python ", "React", "Node.js", "SQL"], "resume_text": "Bangalore | 2 years experience | Skills: AWS, python , React, Node.js, SQL", "years_exp": 2}
+{"candidate_id": "C0184", "city": "Lahore", "raw_skills": ["SQL"], "resume_text": "Lahore | 0 years experience | Skills: SQL", "years_exp": 0}
+{"candidate_id": "C0185", "city": "Dubai", "raw_skills": ["Docker", "React", "SQL", "NodeJS"], "resume_text": "Dubai | 9 years experience | Skills: Docker, React, SQL, NodeJS", "years_exp": 9}
+{"candidate_id": "C0186", "city": "Dubai", "raw_skills": ["React", "NodeJS"], "resume_text": "Dubai | 2 years experience | Skills: React, NodeJS", "years_exp": 2}
+{"candidate_id": "C0187", "city": "Bangalore", "raw_skills": ["PyTorch", "AWS", "Docker", "NodeJS", "Machine Learning"], "resume_text": "Bangalore | 4 years experience | Skills: PyTorch, AWS, Docker, NodeJS, Machine Learning", "years_exp": 4}
+{"candidate_id": "C0188", "city": "Karachi", "raw_skills": ["PyTorch", "Node.js", "AWS", "Python"], "resume_text": "Karachi | 6 years experience | Skills: PyTorch, Node.js, AWS, Python", "years_exp": 6}
+{"candidate_id": "C0189", "city": "Karachi", "raw_skills": ["python ", "PyTorch", "Node.js", "SQL", "Python"], "resume_text": "Karachi | 2 years experience | Skills: python , PyTorch, Node.js, SQL, Python", "years_exp": 2}
+{"candidate_id": "C0190", "city": "Dubai", "raw_skills": ["python ", "Docker", "PyTorch", "React"], "resume_text": "Dubai | 9 years experience | Skills: python , Docker, PyTorch, React", "years_exp": 9}
+{"candidate_id": "C0191", "city": "London", "raw_skills": ["SQL", "Machine Learning"], "resume_text": "London | 7 years experience | Skills: SQL, Machine Learning", "years_exp": 7}
+{"candidate_id": "C0192", "city": "Islamabad", "raw_skills": ["React"], "resume_text": "Islamabad | 0 years experience | Skills: React", "years_exp": 0}
+{"candidate_id": "C0193", "city": "Lahore", "raw_skills": ["python ", "PyTorch", "React"], "resume_text": "Lahore | 8 years experience | Skills: python , PyTorch, React", "years_exp": 8}
+{"candidate_id": "C0194", "city": "Karachi", "raw_skills": ["Docker", "React", "Python"], "resume_text": "Karachi | 10 years experience | Skills: Docker, React, Python", "years_exp": 10}
+{"candidate_id": "C0195", "city": "Dubai", "raw_skills": ["Node.js", "SQL"], "resume_text": "Dubai | 5 years experience | Skills: Node.js, SQL", "years_exp": 5}
+{"candidate_id": "C0196", "city": "London", "raw_skills": ["Python", "Node.js", "React", "SQL"], "resume_text": "London | 6 years experience | Skills: Python, Node.js, React, SQL", "years_exp": 6}
+{"candidate_id": "C0197", "city": "London", "raw_skills": ["python ", "React"], "resume_text": "London | 3 years experience | Skills: python , React", "years_exp": 3}
+{"candidate_id": "C0198", "city": "Lahore", "raw_skills": ["Node.js", "PyTorch", "SQL", "React"], "resume_text": "Lahore | 8 years experience | Skills: Node.js, PyTorch, SQL, React", "years_exp": 8}
+{"candidate_id": "C0199", "city": "Islamabad", "raw_skills": ["Python", "Node.js"], "resume_text": "Islamabad | 10 years experience | Skills: Python, Node.js", "years_exp": 10}
+{"candidate_id": "C0200", "city": "Lahore", "raw_skills": ["SQL", "AWS"], "resume_text": "Lahore | 1 years experience | Skills: SQL, AWS", "years_exp": 1}
+{"candidate_id": "C0201", "city": "London", "raw_skills": ["Docker", "SQL", "NodeJS", "Machine Learning", "React"], "resume_text": "London | 10 years experience | Skills: Docker, SQL, NodeJS, Machine Learning, React", "years_exp": 10}
+{"candidate_id": "C0202", "city": "Karachi", "raw_skills": ["Machine Learning", "AWS", "SQL", "Python"], "resume_text": "Karachi | 2 years experience | Skills: Machine Learning, AWS, SQL, Python", "years_exp": 2}
+{"candidate_id": "C0203", "city": "Lahore", "raw_skills": ["Python", "NodeJS"], "resume_text": "Lahore | 10 years experience | Skills: Python, NodeJS", "years_exp": 10}
+{"candidate_id": "C0204", "city": "Islamabad", "raw_skills": ["SQL", "PyTorch", "python ", "Python"], "resume_text": "Islamabad | 3 years experience | Skills: SQL, PyTorch, python , Python", "years_exp": 3}
+{"candidate_id": "C0205", "city": "Bangalore", "raw_skills": ["Docker", "React", "NodeJS"], "resume_text": "Bangalore | 3 years experience | Skills: Docker, React, NodeJS", "years_exp": 3}
+{"candidate_id": "C0206", "city": "Dubai", "raw_skills": ["Docker", "Python"], "resume_text": "Dubai | 6 years experience | Skills: Docker, Python", "years_exp": 6}
+{"candidate_id": "C0207", "city": "Bangalore", "raw_skills": ["python "], "resume_text": "Bangalore | 0 years experience | Skills: python ", "years_exp": 0}
+{"candidate_id": "C0208", "city": "Islamabad", "raw_skills": ["Docker", "SQL", "python ", "NodeJS", "Python"], "resume_text": "Islamabad | 10 years experience | Skills: Docker, SQL, python , NodeJS, Python", "years_exp": 10}
+{"candidate_id": "C0209", "city": "Islamabad", "raw_skills": ["PyTorch", "python ", "Docker", "AWS", "Python"], "resume_text": "Islamabad | 10 years experience | Skills: PyTorch, python , Docker, AWS, Python", "years_exp": 10}
+{"candidate_id": "C0210", "city": "Lahore", "raw_skills": ["Docker", "SQL"], "resume_text": "Lahore | 7 years experience | Skills: Docker, SQL", "years_exp": 7}
+{"candidate_id": "C0211", "city": "London", "raw_skills": ["python ", "React", "Machine Learning"], "resume_text": "London | 6 years experience | Skills: python , React, Machine Learning", "years_exp": 6}
+{"candidate_id": "C0212", "city": "Dubai", "raw_skills": ["Node.js", "NodeJS", "python ", "AWS"], "resume_text": "Dubai | 6 years experience | Skills: Node.js, NodeJS, python , AWS", "years_exp": 6}
+{"candidate_id": "C0213", "city": "Islamabad", "raw_skills": ["python ", "Node.js", "AWS"], "resume_text": "Islamabad | 10 years experience | Skills: python , Node.js, AWS", "years_exp": 10}
+{"candidate_id": "C0214", "city": "Bangalore", "raw_skills": ["Machine Learning", "PyTorch", "React", "python ", "NodeJS"], "resume_text": "Bangalore | 10 years experience | Skills: Machine Learning, PyTorch, React, python , NodeJS", "years_exp": 10}
+{"candidate_id": "C0215", "city": "Karachi", "raw_skills": ["Machine Learning", "Python", "PyTorch", "SQL"], "resume_text": "Karachi | 5 years experience | Skills: Machine Learning, Python, PyTorch, SQL", "years_exp": 5}
+{"candidate_id": "C0216", "city": "Karachi", "raw_skills": ["Python", "PyTorch"], "resume_text": "Karachi | 8 years experience | Skills: Python, PyTorch", "years_exp": 8}
+{"candidate_id": "C0217", "city": "Islamabad", "raw_skills": ["python "], "resume_text": "Islamabad | 0 years experience | Skills: python ", "years_exp": 0}
+{"candidate_id": "C0218", "city": "Dubai", "raw_skills": ["Machine Learning", "React", "Python", "NodeJS", "SQL"], "resume_text": "Dubai | 7 years experience | Skills: Machine Learning, React, Python, NodeJS, SQL", "years_exp": 7}
+{"candidate_id": "C0219", "city": "London", "raw_skills": ["React", "Node.js", "Python", "NodeJS", "AWS"], "resume_text": "London | 10 years experience | Skills: React, Node.js, Python, NodeJS, AWS", "years_exp": 10}
+{"candidate_id": "C0220", "city": "Islamabad", "raw_skills": ["Python", "NodeJS", "AWS"], "resume_text": "Islamabad | 2 years experience | Skills: Python, NodeJS, AWS", "years_exp": 2}
+{"candidate_id": "C0221", "city": "Bangalore", "raw_skills": ["PyTorch", "Machine Learning", "SQL"], "resume_text": "Bangalore | 10 years experience | Skills: PyTorch, Machine Learning, SQL", "years_exp": 10}
+{"candidate_id": "C0222", "city": "Bangalore", "raw_skills": ["PyTorch", "python "], "resume_text": "Bangalore | 6 years experience | Skills: PyTorch, python ", "years_exp": 6}
+{"candidate_id": "C0223", "city": "Islamabad", "raw_skills": ["Docker"], "resume_text": "Islamabad | 0 years experience | Skills: Docker", "years_exp": 0}
+{"candidate_id": "C0224", "city": "Islamabad", "raw_skills": ["PyTorch", "python ", "Node.js"], "resume_text": "Islamabad | 10 years experience | Skills: PyTorch, python , Node.js", "years_exp": 10}
+{"candidate_id": "C0225", "city": "Islamabad", "raw_skills": ["Machine Learning", "python ", "SQL"], "resume_text": "Islamabad | 7 years experience | Skills: Machine Learning, python , SQL", "years_exp": 7}
+{"candidate_id": "C0226", "city": "Dubai", "raw_skills": ["React", "python ", "Docker"], "resume_text": "Dubai | 6 years experience | Skills: React, python , Docker", "years_exp": 6}
+{"candidate_id": "C0227", "city": "Dubai", "raw_skills": ["Node.js", "NodeJS", "PyTorch", "Docker"], "resume_text": "Dubai | 6 years experience | Skills: Node.js, NodeJS, PyTorch, Docker", "years_exp": 6}
+{"candidate_id": "C0228", "city": "Bangalore", "raw_skills": ["python ", "SQL", "Machine Learning"], "resume_text": "Bangalore | 3 years experience | Skills: python , SQL, Machine Learning", "years_exp": 3}
+{"candidate_id": "C0229", "city": "Dubai", "raw_skills": ["PyTorch", "Node.js"], "resume_text": "Dubai | 9 years experience | Skills: PyTorch, Node.js", "years_exp": 9}
+{"candidate_id": "C0230", "city": "Dubai", "raw_skills": ["Machine Learning", "Node.js", "AWS"], "resume_text": "Dubai | 3 years experience | Skills: Machine Learning, Node.js, AWS", "years_exp": 3}
+{"candidate_id": "C0231", "city": "Karachi", "raw_skills": ["Machine Learning", "SQL", "AWS", "python ", "React"], "resume_text": "Karachi | 4 years experience | Skills: Machine Learning, SQL, AWS, python , React", "years_exp": 4}
+{"candidate_id": "C0232", "city": "Lahore", "raw_skills": ["PyTorch", "AWS", "React"], "resume_text": "Lahore | 8 years experience | Skills: PyTorch, AWS, React", "years_exp": 8}
+{"candidate_id": "C0233", "city": "Islamabad", "raw_skills": ["Node.js", "NodeJS", "Machine Learning", "Docker", "AWS"], "resume_text": "Islamabad | 9 years experience | Skills: Node.js, NodeJS, Machine Learning, Docker, AWS", "years_exp": 9}
+{"candidate_id": "C0234", "city": "Karachi", "raw_skills": ["React", "python "], "resume_text": "Karachi | 6 years experience | Skills: React, python ", "years_exp": 6}
+{"candidate_id": "C0235", "city": "Islamabad", "raw_skills": ["Node.js"], "resume_text": "Islamabad | 0 years experience | Skills: Node.js", "years_exp": 0}
+{"candidate_id": "C0236", "city": "Islamabad", "raw_skills": ["Docker", "python ", "NodeJS"], "resume_text": "Islamabad | 9 years experience | Skills: Docker, python , NodeJS", "years_exp": 9}
+{"candidate_id": "C0237", "city": "Bangalore", "raw_skills": ["Python", "Docker", "PyTorch", "python ", "NodeJS"], "resume_text": "Bangalore | 1 years experience | Skills: Python, Docker, PyTorch, python , NodeJS", "years_exp": 1}
+{"candidate_id": "C0238", "city": "Karachi", "raw_skills": ["python ", "PyTorch", "Node.js", "Machine Learning"], "resume_text": "Karachi | 1 years experience | Skills: python , PyTorch, Node.js, Machine Learning", "years_exp": 1}
+{"candidate_id": "C0239", "city": "Karachi", "raw_skills": ["AWS", "Machine Learning", "Python"], "resume_text": "Karachi | 8 years experience | Skills: AWS, Machine Learning, Python", "years_exp": 8}
+{"candidate_id": "C0240", "city": "Karachi", "raw_skills": ["NodeJS"], "resume_text": "Karachi | 0 years experience | Skills: NodeJS", "years_exp": 0}
+{"candidate_id": "C0241", "city": "Lahore", "raw_skills": ["python ", "SQL", "NodeJS", "Node.js", "Python"], "resume_text": "Lahore | 10 years experience | Skills: python , SQL, NodeJS, Node.js, Python", "years_exp": 10}
+{"candidate_id": "C0242", "city": "Karachi", "raw_skills": ["python ", "Machine Learning", "AWS", "SQL", "Docker"], "resume_text": "Karachi | 10 years experience | Skills: python , Machine Learning, AWS, SQL, Docker", "years_exp": 10}
+{"candidate_id": "C0243", "city": "Karachi", "raw_skills": ["Node.js", "SQL", "Docker"], "resume_text": "Karachi | 10 years experience | Skills: Node.js, SQL, Docker", "years_exp": 10}
+{"candidate_id": "C0244", "city": "Karachi", "raw_skills": ["Node.js", "python ", "PyTorch", "Python", "SQL"], "resume_text": "Karachi | 4 years experience | Skills: Node.js, python , PyTorch, Python, SQL", "years_exp": 4}
+{"candidate_id": "C0245", "city": "Dubai", "raw_skills": ["Docker", "AWS"], "resume_text": "Dubai | 9 years experience | Skills: Docker, AWS", "years_exp": 9}
+{"candidate_id": "C0246", "city": "Karachi", "raw_skills": ["Python", "PyTorch", "python ", "Node.js"], "resume_text": "Karachi | 6 years experience | Skills: Python, PyTorch, python , Node.js", "years_exp": 6}
+{"candidate_id": "C0247", "city": "Lahore", "raw_skills": ["Node.js", "Python", "PyTorch", "SQL"], "resume_text": "Lahore | 2 years experience | Skills: Node.js, Python, PyTorch, SQL", "years_exp": 2}
+{"candidate_id": "C0248", "city": "Islamabad", "raw_skills": ["AWS", "Node.js", "React", "Python", "PyTorch"], "resume_text": "Islamabad | 3 years experience | Skills: AWS, Node.js, React, Python, PyTorch", "years_exp": 3}
+{"candidate_id": "C0249", "city": "Bangalore", "raw_skills": ["NodeJS"], "resume_text": "Bangalore | 0 years experience | Skills: NodeJS", "years_exp": 0}
+{"candidate_id": "C0250", "city": "Karachi", "raw_skills": ["SQL", "React", "Docker", "AWS"], "resume_text": "Karachi | 1 years experience | Skills: SQL, React, Docker, AWS", "years_exp": 1}
+{"candidate_id": "C0251", "city": "Dubai", "raw_skills": ["SQL", "PyTorch", "Python"], "resume_text": "Dubai | 1 years experience | Skills: SQL, PyTorch, Python", "years_exp": 1}
+{"candidate_id": "C0252", "city": "London", "raw_skills": ["Docker", "Machine Learning", "AWS", "NodeJS"], "resume_text": "London | 2 years experience | Skills: Docker, Machine Learning, AWS, NodeJS", "years_exp": 2}
+{"candidate_id": "C0253", "city": "Islamabad", "raw_skills": ["PyTorch", "React", "SQL", "Docker", "Python"], "resume_text": "Islamabad | 8 years experience | Skills: PyTorch, React, SQL, Docker, Python", "years_exp": 8}
+{"candidate_id": "C0254", "city": "London", "raw_skills": ["React", "SQL", "PyTorch"], "resume_text": "London | 7 years experience | Skills: React, SQL, PyTorch", "years_exp": 7}
+{"candidate_id": "C0255", "city": "Karachi", "raw_skills": ["SQL"], "resume_text": "Karachi | 0 years experience | Skills: SQL", "years_exp": 0}
+{"candidate_id": "C0256", "city": "Islamabad", "raw_skills": ["AWS", "PyTorch", "Machine Learning"], "resume_text": "Islamabad | 7 years experience | Skills: AWS, PyTorch, Machine Learning", "years_exp": 7}
+{"candidate_id": "C0257", "city": "Karachi", "raw_skills": ["SQL", "Python", "python ", "PyTorch", "Docker"], "resume_text": "Karachi | 6 years experience | Skills: SQL, Python, python , PyTorch, Docker", "years_exp": 6}
+{"candidate_id": "C0258", "city": "Bangalore", "raw_skills": ["Node.js", "AWS"], "resume_text": "Bangalore | 3 years experience | Skills: Node.js, AWS", "years_exp": 3}
+{"candidate_id": "C0259", "city": "Karachi", "raw_skills": ["NodeJS"], "resume_text": "Karachi | 0 years experience | Skills: NodeJS", "years_exp": 0}
+{"candidate_id": "C0260", "city": "London", "raw_skills": ["Machine Learning", "Node.js"], "resume_text": "London | 7 years experience | Skills: Machine Learning, Node.js", "years_exp": 7}
+{"candidate_id": "C0261", "city": "London", "raw_skills": ["AWS", "python ", "Node.js", "SQL"], "resume_text": "London | 6 years experience | Skills: AWS, python , Node.js, SQL", "years_exp": 6}
+{"candidate_id": "C0262", "city": "Islamabad", "raw_skills": ["python ", "Python", "Node.js"], "resume_text": "Islamabad | 5 years experience | Skills: python , Python, Node.js", "years_exp": 5}
+{"candidate_id": "C0263", "city": "Bangalore", "raw_skills": ["SQL", "Machine Learning"], "resume_text": "Bangalore | 9 years experience | Skills: SQL, Machine Learning", "years_exp": 9}
+{"candidate_id": "C0264", "city": "London", "raw_skills": ["AWS", "NodeJS", "python ", "Machine Learning"], "resume_text": "London | 10 years experience | Skills: AWS, NodeJS, python , Machine Learning", "years_exp": 10}
+{"candidate_id": "C0265", "city": "Karachi", "raw_skills": ["PyTorch", "Machine Learning"], "resume_text": "Karachi | 8 years experience | Skills: PyTorch, Machine Learning", "years_exp": 8}
+{"candidate_id": "C0266", "city": "London", "raw_skills": ["React"], "resume_text": "London | 0 years experience | Skills: React", "years_exp": 0}
+{"candidate_id": "C0267", "city": "Islamabad", "raw_skills": ["PyTorch", "React", "NodeJS"], "resume_text": "Islamabad | 3 years experience | Skills: PyTorch, React, NodeJS", "years_exp": 3}
+{"candidate_id": "C0268", "city": "Karachi", "raw_skills": ["AWS", "Python", "PyTorch"], "resume_text": "Karachi | 3 years experience | Skills: AWS, Python, PyTorch", "years_exp": 3}
+{"candidate_id": "C0269", "city": "Dubai", "raw_skills": ["Machine Learning", "python ", "React"], "resume_text": "Dubai | 8 years experience | Skills: Machine Learning, python , React", "years_exp": 8}
+{"candidate_id": "C0270", "city": "Islamabad", "raw_skills": ["Docker", "python ", "Node.js", "AWS", "PyTorch"], "resume_text": "Islamabad | 8 years experience | Skills: Docker, python , Node.js, AWS, PyTorch", "years_exp": 8}
+{"candidate_id": "C0271", "city": "Karachi", "raw_skills": ["Node.js", "React", "Machine Learning", "Docker"], "resume_text": "Karachi | 9 years experience | Skills: Node.js, React, Machine Learning, Docker", "years_exp": 9}
+{"candidate_id": "C0272", "city": "Lahore", "raw_skills": ["React", "Node.js"], "resume_text": "Lahore | 1 years experience | Skills: React, Node.js", "years_exp": 1}
+{"candidate_id": "C0273", "city": "Islamabad", "raw_skills": ["PyTorch", "React", "SQL"], "resume_text": "Islamabad | 6 years experience | Skills: PyTorch, React, SQL", "years_exp": 6}
+{"candidate_id": "C0274", "city": "Karachi", "raw_skills": ["Node.js", "SQL", "python ", "React"], "resume_text": "Karachi | 9 years experience | Skills: Node.js, SQL, python , React", "years_exp": 9}
+{"candidate_id": "C0275", "city": "London", "raw_skills": ["Node.js", "PyTorch", "Python"], "resume_text": "London | 10 years experience | Skills: Node.js, PyTorch, Python", "years_exp": 10}
+{"candidate_id": "C0276", "city": "Karachi", "raw_skills": ["Machine Learning"], "resume_text": "Karachi | 0 years experience | Skills: Machine Learning", "years_exp": 0}
+{"candidate_id": "C0277", "city": "Islamabad", "raw_skills": ["Machine Learning", "Python", "AWS", "PyTorch", "SQL"], "resume_text": "Islamabad | 10 years experience | Skills: Machine Learning, Python, AWS, PyTorch, SQL", "years_exp": 10}
+{"candidate_id": "C0278", "city": "Islamabad", "raw_skills": ["NodeJS", "Docker", "SQL", "Machine Learning", "Python"], "resume_text": "Islamabad | 5 years experience | Skills: NodeJS, Docker, SQL, Machine Learning, Python", "years_exp": 5}
+{"candidate_id": "C0279", "city": "London", "raw_skills": ["AWS"], "resume_text": "London | 0 years experience | Skills: AWS", "years_exp": 0}
+{"candidate_id": "C0280", "city": "Bangalore", "raw_skills": ["Machine Learning", "Node.js", "PyTorch", "Docker"], "resume_text": "Bangalore | 4 years experience | Skills: Machine Learning, Node.js, PyTorch, Docker", "years_exp": 4}
+{"candidate_id": "C0281", "city": "London", "raw_skills": ["Node.js", "PyTorch", "python ", "Machine Learning", "AWS"], "resume_text": "London | 6 years experience | Skills: Node.js, PyTorch, python , Machine Learning, AWS", "years_exp": 6}
+{"candidate_id": "C0282", "city": "Bangalore", "raw_skills": ["AWS"], "resume_text": "Bangalore | 0 years experience | Skills: AWS", "years_exp": 0}
+{"candidate_id": "C0283", "city": "Lahore", "raw_skills": ["Python"], "resume_text": "Lahore | 0 years experience | Skills: Python", "years_exp": 0}
+{"candidate_id": "C0284", "city": "Islamabad", "raw_skills": ["NodeJS", "Node.js", "PyTorch", "SQL", "AWS"], "resume_text": "Islamabad | 10 years experience | Skills: NodeJS, Node.js, PyTorch, SQL, AWS", "years_exp": 10}
+{"candidate_id": "C0285", "city": "Islamabad", "raw_skills": ["React", "AWS", "Machine Learning", "Node.js", "NodeJS"], "resume_text": "Islamabad | 3 years experience | Skills: React, AWS, Machine Learning, Node.js, NodeJS", "years_exp": 3}
+{"candidate_id": "C0286", "city": "Karachi", "raw_skills": ["Docker"], "resume_text": "Karachi | 0 years experience | Skills: Docker", "years_exp": 0}
+{"candidate_id": "C0287", "city": "Dubai", "raw_skills": ["Machine Learning", "PyTorch", "Python"], "resume_text": "Dubai | 4 years experience | Skills: Machine Learning, PyTorch, Python", "years_exp": 4}
+{"candidate_id": "C0288", "city": "Karachi", "raw_skills": ["SQL", "React", "Python", "Docker", "AWS"], "resume_text": "Karachi | 10 years experience | Skills: SQL, React, Python, Docker, AWS", "years_exp": 10}
+{"candidate_id": "C0289", "city": "Bangalore", "raw_skills": ["SQL"], "resume_text": "Bangalore | 0 years experience | Skills: SQL", "years_exp": 0}
+{"candidate_id": "C0290", "city": "London", "raw_skills": ["Python", "Docker", "Machine Learning", "SQL"], "resume_text": "London | 7 years experience | Skills: Python, Docker, Machine Learning, SQL", "years_exp": 7}
+{"candidate_id": "C0291", "city": "Dubai", "raw_skills": ["python ", "Docker", "AWS", "React"], "resume_text": "Dubai | 9 years experience | Skills: python , Docker, AWS, React", "years_exp": 9}
+{"candidate_id": "C0292", "city": "Dubai", "raw_skills": ["Node.js", "python "], "resume_text": "Dubai | 10 years experience | Skills: Node.js, python ", "years_exp": 10}
+{"candidate_id": "C0293", "city": "Bangalore", "raw_skills": ["Node.js", "NodeJS", "Docker", "SQL"], "resume_text": "Bangalore | 6 years experience | Skills: Node.js, NodeJS, Docker, SQL", "years_exp": 6}
+{"candidate_id": "C0294", "city": "Karachi", "raw_skills": ["Node.js"], "resume_text": "Karachi | 0 years experience | Skills: Node.js", "years_exp": 0}
+{"candidate_id": "C0295", "city": "London", "raw_skills": ["Node.js", "React", "Machine Learning", "AWS", "SQL"], "resume_text": "London | 8 years experience | Skills: Node.js, React, Machine Learning, AWS, SQL", "years_exp": 8}
+{"candidate_id": "C0296", "city": "Islamabad", "raw_skills": ["Machine Learning", "PyTorch", "AWS", "React"], "resume_text": "Islamabad | 10 years experience | Skills: Machine Learning, PyTorch, AWS, React", "years_exp": 10}
+{"candidate_id": "C0297", "city": "Dubai", "raw_skills": ["PyTorch", "python ", "Docker", "SQL"], "resume_text": "Dubai | 1 years experience | Skills: PyTorch, python , Docker, SQL", "years_exp": 1}
+{"candidate_id": "C0298", "city": "Islamabad", "raw_skills": ["SQL", "NodeJS", "Python", "Machine Learning", "React"], "resume_text": "Islamabad | 1 years experience | Skills: SQL, NodeJS, Python, Machine Learning, React", "years_exp": 1}
+{"candidate_id": "C0299", "city": "Lahore", "raw_skills": ["Node.js", "NodeJS", "Python", "SQL", "PyTorch"], "resume_text": "Lahore | 10 years experience | Skills: Node.js, NodeJS, Python, SQL, PyTorch", "years_exp": 10}
+{"candidate_id": "C0300", "city": "Karachi", "raw_skills": ["Docker", "Node.js", "Machine Learning", "PyTorch"], "resume_text": "Karachi | 8 years experience | Skills: Docker, Node.js, Machine Learning, PyTorch", "years_exp": 8}
