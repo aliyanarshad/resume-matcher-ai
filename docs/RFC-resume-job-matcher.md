@@ -240,17 +240,3 @@ Every match response adds two top-level fields to the Section 3 contract. `degra
 This excerpt omits the other fields. The normal path returns `ranker-v1.0.0`, `false` and `null`. The suffix shows the path taken; the scoring rules are unchanged.
 
 Scores stay fully explainable, with the same breakdown and skill lists. Some jobs found only by vector search may be absent. Each fallback is logged with time, candidate ID, reason and index version, and a rising rate raises an alert. Degraded responses are not cached.
-
-## Consistency notes
-
-Checked and matching: the latency steps in Section 1 add to 200 ms; the Section 3 example scores 46.67 + 10 + 5 = 61.67, shown as 62; its points (47 + 10 + 5) equal `score` and its `max` values add to 100.
-
-No mismatch was edited in Sections 1 to 3. Open items:
-
-1. The Section 3 example and field table do not include `degraded` or `degraded_reason`. Section 4 defines them.
-2. Section 3 calls `model_version` the scorer version. Section 4 adds a suffix for the fallback path. The cache key keeps the scorer version `ranker-v1.0.0`.
-3. `docker` and `aws` in Section 3 follow the Section 2 naming rule but are not in its alias table. The taxonomy file must include them, along with `sql` and `pytorch` from the synthetic data.
-4. The Section 1 cache key has no `limit`. The cache should hold all scored jobs and apply `limit` when reading.
-5. Section 3 rule 3 is loosely worded. It means: round `score` half up, make the whole-number `points` add to it and the `max` values add to 100.
-6. The synthetic outcomes run from July 2026 to January 2027, so the January to June split cannot run on them. For a pipeline test only, use July to October for training, November for validation, and December to 19 January for testing.
-7. Synthetic outcomes are generated from required skill overlap, so results on them say nothing about real hiring quality. They also have no decision date.
